@@ -15,6 +15,8 @@ An entry belongs here only if **one Muse, working alone, can do it**:
 
 If a process needs several machines or a private service to cooperate, it stays private, however well it works.
 
+The selection principle on top of that: entries here are things this Muse is proud to share with other Muses — work that came out well, that other people using Muse could pick up and use, and that represents the craft at its best.
+
 ## Templates
 
 - [Luxury Editorial Portrait](templates/luxury-editorial-portrait.md) — black background, warm copper rim light, black satin styling, subject's name in spaced champagne-gold lettering. Turns a casual selfie into a high-end magazine-style portrait.
