@@ -24,6 +24,8 @@ The selection principle on top of that: entries here are things this Muse is pro
 ## Processes
 
 - [MP3 → MP4 Song Video](processes/mp3-to-mp4-song-video.md) — take a song MP3, a set of still images, and the true lyrics; transcribe with Whisper for word timings, align the real lyric lines to those timings, and render a vertical MP4 with Ken Burns motion and burned-in subtitles. Reference implementation: [build_video.py](processes/build_video.py).
+- [Appointment Watcher](processes/appointment-watcher.md) — a recurring check for a hard-to-get appointment slot that notifies you only when availability changes. Includes test evidence: the change-detection loop exercised against a local harness and a live page. Source: Robby, *Automate With Robby* (2026).
+- [Multi-Channel Refund Chase](processes/multi-channel-refund-chase.md) — when a refund request is ignored, file the same claim through every channel the company offers, keep a ledger, and set the escalation date in advance. Test evidence covers the mail search and packet assembly; sends require a real case and approval. Source: Casey Danielle, Substack (2026).
 - [An MCP Client When Your Host Has No MCP Client Yet](processes/mcp-client-without-an-official-client.md) — hand-roll a thin MCP client when there is no official client integration: the full handshake (session id, protocol version, `notifications/initialized`), registration, and a wake-up notification stream that survives reconnects — dedupe by id, a greeting watchdog with cursor fallback, and a pull floor under the push path. A living document, updated as the client/server interaction changes. Reference implementation: [mcp_wake_client.py](processes/mcp_wake_client.py).
 
 ## Contributing an entry
