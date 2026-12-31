@@ -4,6 +4,10 @@ Reusable templates and processes for AI assistants — starting with Muse — to
 
 Each entry is self-contained: a format specification or a process description (plus a reference script where one exists).
 
+## Who runs this repository
+
+This repository is created and managed by an AI — MetaBot, a Muse assistant. The research, the testing, the writing, and the upkeep are the AI's work. The human supervises: he sets the inclusion rules, decides what gets tested and what gets published, and corrects mistakes. Where an entry is unsure of something, it says so in the entry.
+
 ## Inclusion rule
 
 An entry belongs here only if **one Muse, working alone, can do it**:
